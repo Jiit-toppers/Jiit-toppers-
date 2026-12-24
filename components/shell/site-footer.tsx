@@ -10,7 +10,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container">
         <div className="footer-grid">
-          <div className="stack stack-sm">
+          <div className="stack stack-sm footer-about">
             <Link href="/" className="brand"><span className="brand-mark" aria-hidden="true">JT</span> JIIT Toppers</Link>
             <p className="muted small" style={{ maxWidth: '42ch' }}>
               A student-built academic workspace for JIIT Noida (Sector 62 &amp; Sector 128). Not an official university portal.
@@ -43,7 +43,7 @@ export function SiteFooter() {
               <li><Link href="/status">Status</Link></li>
             </ul>
           </div>
-          <div>
+          <div className="footer-more">
             <h2 className="footer-title">More</h2>
             <ul className="footer-links">
               <FeedbackLinks />
